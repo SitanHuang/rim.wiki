@@ -11,12 +11,21 @@ keys:
 
 TODOs:
 1. implement airline/statusline
+
 2. open files
+
 3. insert mode
+
 4. switching modes
+
 5. history
+
 6. undo
+
 7. redo
+
 8. syntax highlighting
+
 9. baseic commands with autocomplete(maybe)
+
 10. ALPHA release
