@@ -10,7 +10,7 @@ keys:
 * : go to command mode(currently implemented %1)
 
 TODOs:
-1. implement airline/statusline
+<del>1. implement airline/statusline</del>
 
 2. open files
 
