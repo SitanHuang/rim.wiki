@@ -12,7 +12,7 @@ keys:
 TODOs:
 <del>1. implement airline/statusline</del>
 
-2. open files
+<del>2. open files</del>
 
 3. insert mode
 
